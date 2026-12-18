@@ -12,7 +12,6 @@
 <p align="center">
     <a href="https://codeclimate.com/github/lightspeeddevelopment/to-vehicles"><img src="https://codeclimate.com/github/lightspeeddevelopment/to-vehicles/badges/gpa.svg" alt="Code Climate"></a>
     <a href="https://scrutinizer-ci.com/g/lightspeeddevelopment/to-vehicles?branch=master"><img src="https://scrutinizer-ci.com/g/lightspeeddevelopment/to-vehicles/badges/quality-score.png?b=master" alt="Scrutinizer"></a>
-	<a href="https://travis-ci.org/github/lightspeeddevelopment/to-vehicles"><img src="https://travis-ci.org/lightspeeddevelopment/to-vehicles.svg?branch=master" alt="Build Status"></a>
 </p>
 
 Welcome to the [Tour Operator Vehicles extension](https://www.lsdev.biz/lsx/extensions/tour-operator/vehicles/).
